@@ -1,0 +1,6 @@
+node_modules
+.git
+.env
+proxies.txt
+*.zip
+.DS_Store

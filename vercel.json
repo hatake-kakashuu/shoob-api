@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/health", "destination": "/api/health" },
+    { "source": "/load", "destination": "/api/load" },
+    { "source": "/images/:path*", "destination": "/api/load?path=/images/:path*" },
+    { "source": "/", "destination": "/api/load" }
+  ]
+}
