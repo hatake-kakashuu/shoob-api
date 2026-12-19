@@ -30,7 +30,9 @@ https://<your-app>.vercel.app/images/cards/3/6a0f62bfa36e3d3da3cbcb2608451925a42
    - `CACHE_MAX_BYTES` (default `52428800` — 50 MB)
    - `CDN` (default `https://cdn.shoob.gg`)
    - `ALLOWED_HOSTS` (optional comma-separated host allowlist, e.g. `cdn.shoob.gg`)
-   - `DEFAULT_PROXY` (automatically `false` on Vercel for fast serverless responses)
+   - `DEFAULT_PROXY` (default `true` — required on Vercel because `cdn.shoob.gg` returns `403` to direct AWS IPs)
+   - `PROXY_TIMEOUT_MS` (default `5000` — per-proxy timeout so dead proxies fail fast)
+   - `SCAN_CONCURRENCY` (default `120` — parallel proxy scan workers)
 
 ## Run Locally
 
